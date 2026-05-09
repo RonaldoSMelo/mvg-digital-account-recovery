@@ -1,85 +1,36 @@
-# MVG Digital Account Recovery
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-Landing page premium para atendimento jurídico em recuperação de contas digitais, perfis invadidos, bloqueios em redes sociais, restrições em anúncios e saldos retidos em plataformas. O projeto foi criado com foco em clareza comercial, autoridade jurídica e conversão via WhatsApp.
+## Getting Started
 
-## Visão Geral
-
-A página apresenta uma experiência institucional para escritórios ou profissionais que atuam com direito digital. A estrutura guia o visitante desde a identificação do problema até a solicitação de uma avaliação jurídica, com mensagens direcionadas para diferentes tipos de caso.
-
-## Principais Recursos
-
-- Hero section com proposta de valor clara e visual premium.
-- Bloco de seleção por plataforma com redirecionamento para WhatsApp.
-- Cards para casos comuns, como conta invadida, perfil suspenso e saldo retido.
-- Seção de processo com etapas do atendimento jurídico.
-- FAQ com respostas objetivas para reduzir dúvidas antes do contato.
-- Layout responsivo para desktop, tablet e mobile.
-- Projeto estático, sem dependências de build.
-
-## Tecnologias
-
-- HTML5
-- CSS3
-- JavaScript
-- Node.js apenas para servidor local de pré-visualização
-
-## Estrutura do Projeto
-
-```text
-.
-├── index.html
-├── script.js
-├── serve.mjs
-└── styles.css
-```
-
-## Como Executar Localmente
-
-Clone o repositório e acesse a pasta do projeto:
+First, run the development server:
 
 ```bash
-git clone <url-do-repositorio>
-cd mvg-digital-account-recovery
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
-Inicie o servidor local:
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-```bash
-node serve.mjs
-```
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-Depois acesse:
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-```text
-http://127.0.0.1:4173/
-```
+## Learn More
 
-Também é possível abrir o `index.html` diretamente no navegador, já que a página é estática.
+To learn more about Next.js, take a look at the following resources:
 
-## Personalização
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-Os links de WhatsApp estão no arquivo `index.html` e no redirecionamento dinâmico de plataformas em `script.js`. Para alterar o número, substitua o telefone configurado nos links:
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-```text
-5517997011963
-```
+## Deploy on Vercel
 
-As cores, espaçamentos, tipografia e responsividade estão centralizados em `styles.css`, com variáveis CSS declaradas no seletor `:root`.
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-## Deploy
-
-Por ser uma landing page estática, o projeto pode ser publicado em serviços como:
-
-- GitHub Pages
-- Netlify
-- Vercel
-- Cloudflare Pages
-- Hospedagem tradicional com Apache ou Nginx
-
-## Observação Jurídica
-
-O conteúdo da página deve ser revisado por responsável jurídico antes da publicação. A comunicação evita promessa de resultado e posiciona o atendimento como avaliação individual de viabilidade, urgência e documentação.
-
-## Licença
-
-Uso interno ou privado. Defina uma licença pública antes de distribuir ou reutilizar o projeto em outros contextos.
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

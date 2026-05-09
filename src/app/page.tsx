@@ -6,6 +6,7 @@ import {
   FileCheck2,
   Gavel,
   Mail,
+  MessageCircle,
   MessageSquare,
   Phone,
   Scale,
@@ -239,7 +240,7 @@ export default function Home() {
             href={primaryWhatsApp}
             target="_blank"
             rel="noreferrer"
-            className="hidden items-center gap-2 rounded-full bg-[#e2b879] px-5 py-3 text-sm font-bold text-zinc-950 shadow-lg shadow-black/20 transition-colors hover:bg-[#f0ca8d] md:inline-flex"
+            className="whatsapp-neon-cta hidden items-center gap-2 rounded-full bg-[#e2b879] px-5 py-3 text-sm font-bold text-zinc-950 shadow-lg shadow-black/20 transition-colors hover:bg-[#f0ca8d] md:inline-flex"
           >
             Consulta pelo WhatsApp
             <Phone size={17} />
@@ -268,9 +269,11 @@ export default function Home() {
                 href={primaryWhatsApp}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center justify-center gap-3 rounded-md bg-[#e2b879] px-7 py-4 text-base font-bold text-zinc-950 shadow-xl shadow-black/25 transition-colors hover:bg-[#f0ca8d]"
+                className="whatsapp-neon-cta inline-flex items-center justify-center gap-3 rounded-full bg-[#e2b879] px-7 py-4 text-base font-bold text-zinc-950 shadow-xl shadow-black/25 transition-colors hover:bg-[#f0ca8d] sm:px-8"
               >
-                Avaliar meu caso no WhatsApp
+                <span className="text-center sm:whitespace-nowrap">
+                  Avaliar meu caso no WhatsApp
+                </span>
                 <ArrowRight size={20} />
               </Link>
               <p className="text-sm text-zinc-400">
@@ -294,7 +297,7 @@ export default function Home() {
               ))}
             </div>
 
-            <div className="mt-6 max-w-2xl rounded-2xl border border-white/10 bg-white/[0.04] p-4 shadow-2xl shadow-black/10 backdrop-blur xl:w-[calc(100vw-4rem)] xl:max-w-[calc(80rem-4rem)]">
+            <div className="mt-6 max-w-2xl rounded-2xl border border-white/10 bg-white/[0.04] p-4 shadow-2xl shadow-black/10 backdrop-blur lg:w-[calc(100vw-4rem)] lg:max-w-[calc(80rem-4rem)]">
               <div className="flex items-center justify-between gap-4">
                 <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#e2b879]">
                   Plataformas atendidas
@@ -629,7 +632,7 @@ export default function Home() {
             href={primaryWhatsApp}
             target="_blank"
             rel="noreferrer"
-            className="mt-8 inline-flex items-center justify-center gap-3 rounded-full bg-zinc-950 px-8 py-5 text-lg font-bold text-white shadow-xl transition hover:bg-zinc-800"
+            className="whatsapp-neon-cta mt-8 inline-flex items-center justify-center gap-3 rounded-full bg-zinc-950 px-8 py-5 text-lg font-bold text-white shadow-xl transition hover:bg-zinc-800"
           >
             <MessageSquare size={24} />
             Avaliar meu caso gratuitamente
@@ -656,10 +659,10 @@ export default function Home() {
         href={primaryWhatsApp}
         target="_blank"
         rel="noreferrer"
-        className="fixed inset-x-4 bottom-4 z-50 inline-flex items-center justify-center gap-2 rounded-full bg-[#e2b879] px-5 py-4 text-sm font-bold text-zinc-950 shadow-2xl shadow-black/25 md:hidden"
+        aria-label="Falar com a MVG Advogados pelo WhatsApp"
+        className="whatsapp-neon-cta whatsapp-floating-icon fixed bottom-8 right-8 z-50 hidden size-16 items-center justify-center rounded-full p-0 text-white shadow-2xl md:inline-flex"
       >
-        <MessageSquare size={20} />
-        Avaliar caso no WhatsApp
+        <MessageCircle size={31} strokeWidth={2.4} />
       </Link>
     </main>
   );

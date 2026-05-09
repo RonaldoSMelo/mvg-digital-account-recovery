@@ -81,9 +81,9 @@ const supportedPlatforms = [
   { name: "Facebook", domain: "facebook.com" },
   { name: "TikTok", domain: "tiktok.com" },
   { name: "YouTube", domain: "youtube.com" },
-  { name: "Google", domain: "google.com" },
-  { name: "Gmail", domain: "mail.google.com" },
-  { name: "Google Ads", domain: "ads.google.com" },
+  { name: "Gmail", domain: "mail.google.com", iconSrc: "/platform-icons/gmail.svg" },
+  { name: "Google", domain: "google.com", iconSrc: "/platform-icons/google.svg" },
+  { name: "Google Ads", domain: "ads.google.com", iconSrc: "/platform-icons/google-ads.svg" },
   { name: "Apple", domain: "apple.com" },
   { name: "Mercado Livre", domain: "mercadolivre.com.br" },
   { name: "Amazon", domain: "amazon.com.br" },
@@ -326,7 +326,10 @@ export default function Home() {
                           className="group flex size-12 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-white shadow-lg shadow-black/20 ring-1 ring-white/40 transition duration-300 hover:-translate-y-1 hover:scale-110 hover:shadow-[#e2b879]/20"
                         >
                           <Image
-                            src={`https://www.google.com/s2/favicons?domain=${platform.domain}&sz=128`}
+                            src={
+                              platform.iconSrc ??
+                              `https://www.google.com/s2/favicons?domain=${platform.domain}&sz=128`
+                            }
                             alt=""
                             width={30}
                             height={30}
@@ -423,7 +426,10 @@ export default function Home() {
                 >
                   <span className="flex size-10 items-center justify-center rounded-lg bg-zinc-50 shadow-inner transition duration-300 group-hover:scale-110 group-hover:bg-[#fff7e8] sm:size-12">
                     <Image
-                      src={`https://www.google.com/s2/favicons?domain=${platform.domain}&sz=128`}
+                      src={
+                        platform.iconSrc ??
+                        `https://www.google.com/s2/favicons?domain=${platform.domain}&sz=128`
+                      }
                       alt=""
                       width={32}
                       height={32}

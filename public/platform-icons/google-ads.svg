@@ -1,0 +1,7 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="40" height="40" rx="8" fill="#1557A6"/>
+  <path fill="#4285F4" d="M18.4 8.2c1.9-1.1 4.4-.4 5.5 1.6l12.2 21.1c1.1 2 .4 4.4-1.6 5.6-2 1.1-4.4.4-5.6-1.6L16.7 13.8c-1.1-2-.4-4.5 1.7-5.6z"/>
+  <path fill="#FBBC04" d="M27.6 8.2c2 1.1 2.7 3.6 1.6 5.6L18.6 32.2c-1.1 2-3.6 2.7-5.6 1.6-2-1.1-2.7-3.6-1.6-5.6L22 9.8c1.1-2 3.6-2.7 5.6-1.6z"/>
+  <circle cx="14.6" cy="32.2" r="5.3" fill="#34A853"/>
+  <text x="24" y="41" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="5.6" font-weight="700" text-anchor="middle">Google Ads</text>
+</svg>

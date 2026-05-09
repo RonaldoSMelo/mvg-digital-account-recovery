@@ -22,9 +22,7 @@ import Link from "next/link";
 const whatsappPhone = "5517996692747";
 
 const whatsappUrl = (message: string) =>
-  `https://api.whatsapp.com/send?phone=${whatsappPhone}&text=${encodeURIComponent(
-    message
-  )}`;
+  `https://wa.me/${whatsappPhone}?text=${encodeURIComponent(message)}`;
 
 const primaryWhatsApp = whatsappUrl(
   "Olá, perdi acesso ou tive uma conta bloqueada e quero avaliar meu caso com a BSB Escritório de Advogados."
@@ -98,7 +96,7 @@ const supportedPlatforms = [
 ];
 
 const stats = [
-  { value: "+7.000", label: "casos digitais analisados e conduzidos" },
+  { value: "Especialista", label: "em Direito Digital e Recuperação de Contas" },
   { value: "OAB/SP", label: "548.486 - atuação jurídica regular" },
   { value: "100%", label: "atendimento online em todo o Brasil" },
   { value: "Urgência", label: "avaliação de medidas rápidas e liminares" },
@@ -352,19 +350,19 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="relative mx-auto mt-2 flex w-full max-w-[520px] justify-center lg:mt-0 lg:justify-end">
-            <div className="absolute bottom-0 left-1/2 h-[86%] w-[92%] -translate-x-1/2 rounded-[2rem] bg-[#e2b879] shadow-2xl shadow-black/30 lg:left-auto lg:right-0 lg:translate-x-0" />
-            <div className="relative z-10 h-[430px] w-full max-w-[440px] overflow-hidden sm:h-[500px] lg:h-[560px]">
+          <div className="relative mx-auto mt-2 flex w-full max-w-[520px] justify-center lg:-mt-24 lg:max-w-[600px] lg:justify-end">
+            <div className="absolute bottom-0 left-1/2 h-[86%] w-[92%] -translate-x-1/2 rounded-[2rem] bg-[#e2b879] shadow-2xl shadow-black/30 lg:left-0 lg:right-0 lg:h-[68%] lg:w-full lg:translate-x-0" />
+            <div className="relative z-10 h-[430px] w-full max-w-[440px] overflow-hidden sm:h-[500px] lg:h-[650px] lg:overflow-visible">
               <Image
                 src="/dr-luiz-hero.png"
                 alt="Dr. Luiz Braz de Melo Machado Junior, advogado especialista em Direito Digital"
                 fill
-                className="object-contain object-bottom drop-shadow-2xl lg:origin-bottom lg:-translate-x-12 lg:object-cover lg:object-bottom"
+                className="scale-100 object-contain object-bottom drop-shadow-2xl transition-transform duration-500 lg:origin-bottom lg:scale-110 lg:-translate-x-10 lg:hover:scale-[1.15]"
                 priority
-                sizes="(min-width: 1024px) 440px, 85vw"
+                sizes="(min-width: 1024px) 600px, 85vw"
               />
             </div>
-            <div className="absolute bottom-5 left-0 z-20 max-w-[270px] rounded-xl border border-white/10 bg-zinc-950/85 p-4 shadow-2xl backdrop-blur sm:bottom-6">
+            <div className="absolute bottom-5 left-4 z-20 max-w-[270px] rounded-xl border border-white/10 bg-zinc-950/85 p-4 shadow-2xl backdrop-blur sm:bottom-8 sm:left-6">
               <p className="text-sm font-bold text-white">Dr. Luiz Braz de Melo Machado Junior</p>
               <p className="mt-1 text-xs leading-5 text-zinc-300">
                 Atuação em disputas contra plataformas digitais e recuperação de

@@ -9,7 +9,6 @@ import {
   MessageCircle,
   MessageSquare,
   Phone,
-  Scale,
   SearchCheck,
   ShieldCheck,
   ShoppingCart,
@@ -20,7 +19,7 @@ import {
 import Image from "next/image";
 import Link from "next/link";
 
-const whatsappPhone = "5517997470407";
+const whatsappPhone = "5517996692747";
 
 const whatsappUrl = (message: string) =>
   `https://api.whatsapp.com/send?phone=${whatsappPhone}&text=${encodeURIComponent(
@@ -28,7 +27,7 @@ const whatsappUrl = (message: string) =>
   )}`;
 
 const primaryWhatsApp = whatsappUrl(
-  "Olá, perdi acesso ou tive uma conta bloqueada e quero avaliar meu caso com a MVG Advogados."
+  "Olá, perdi acesso ou tive uma conta bloqueada e quero avaliar meu caso com a BSB Escritório de Advogados."
 );
 
 const platformCases: {
@@ -100,7 +99,7 @@ const supportedPlatforms = [
 
 const stats = [
   { value: "+7.000", label: "casos digitais analisados e conduzidos" },
-  { value: "OAB-SP", label: "373204 - atuação jurídica regular" },
+  { value: "OAB/SP", label: "548.486 - atuação jurídica regular" },
   { value: "100%", label: "atendimento online em todo o Brasil" },
   { value: "Urgência", label: "avaliação de medidas rápidas e liminares" },
 ];
@@ -175,14 +174,14 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "LegalService",
-      name: "MVG Advogados",
+      name: "BSB Escritório de Advogados",
       description:
         "Escritório de advocacia com atuação em Direito Digital, recuperação de contas bloqueadas, hackeadas ou banidas e disputas contra plataformas digitais.",
       areaServed: "BR",
       telephone: `+${whatsappPhone}`,
       founder: {
         "@type": "Person",
-        name: "Dr. Marcus Galante",
+        name: "Dr. Luiz Braz de Melo Machado Junior",
       },
       serviceType: [
         "Direito Digital",
@@ -213,12 +212,21 @@ export default function Home() {
       />
 
       <section className="relative overflow-hidden bg-[#252525] text-white">
-        <nav className="relative z-20 mx-auto flex max-w-7xl items-center justify-between px-4 py-5 sm:px-8">
-          <Link href="#" className="flex items-center gap-3" aria-label="MVG Advogados">
-            <Scale className="text-[#e2b879]" size={34} />
-            <span className="font-serif text-2xl font-bold tracking-wide text-[#e2b879]">
-              MVG
-            </span>
+        <nav className="relative z-20 mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-8 sm:py-4">
+          <Link
+            href="#"
+            className="flex shrink-0 items-center"
+            aria-label="BSB Escritório de Advogados"
+          >
+            <Image
+              src="/bsb-logo.png"
+              alt="BSB Escritório de Advogados"
+              width={1352}
+              height={1168}
+              className="h-auto w-[104px] sm:w-[120px]"
+              priority
+              sizes="(min-width: 640px) 120px, 104px"
+            />
           </Link>
 
           <div className="hidden items-center gap-7 text-sm font-medium text-zinc-300 md:flex">
@@ -251,7 +259,7 @@ export default function Home() {
           <div className="min-w-0">
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#e2b879]/30 bg-white/5 px-4 py-2 text-sm font-semibold text-[#f0ca8d]">
               <ShieldCheck size={18} />
-              Direito Digital | OAB-SP 373204
+              Direito Digital | OAB/SP 548.486
             </div>
 
             <h1 className="max-w-3xl font-serif text-4xl font-bold leading-[1.05] text-white sm:text-5xl lg:text-6xl">
@@ -260,7 +268,7 @@ export default function Home() {
 
             <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
               Se Instagram, WhatsApp, Facebook, Google ou uma plataforma de vendas
-              ignorou seu suporte, a MVG Advogados avalia seu caso e atua para
+              ignorou seu suporte, a BSB Escritório de Advogados avalia seu caso e atua para
               buscar a recuperação do acesso com urgência.
             </p>
 
@@ -348,16 +356,16 @@ export default function Home() {
             <div className="absolute bottom-0 left-1/2 h-[86%] w-[92%] -translate-x-1/2 rounded-[2rem] bg-[#e2b879] shadow-2xl shadow-black/30 lg:left-auto lg:right-0 lg:translate-x-0" />
             <div className="relative z-10 h-[430px] w-full max-w-[440px] overflow-hidden sm:h-[500px] lg:h-[560px]">
               <Image
-                src="/lawyer_portrait_transparent.png"
-                alt="Dr. Marcus Galante, advogado especialista em Direito Digital"
+                src="/dr-luiz-hero.png"
+                alt="Dr. Luiz Braz de Melo Machado Junior, advogado especialista em Direito Digital"
                 fill
-                className="translate-y-0 scale-[1.05] object-contain object-bottom drop-shadow-2xl sm:translate-y-[-6%] sm:scale-[1.14] lg:translate-y-[-8%]"
+                className="object-contain object-bottom drop-shadow-2xl lg:origin-bottom lg:-translate-x-12 lg:object-cover lg:object-bottom"
                 priority
                 sizes="(min-width: 1024px) 440px, 85vw"
               />
             </div>
             <div className="absolute bottom-5 left-0 z-20 max-w-[270px] rounded-xl border border-white/10 bg-zinc-950/85 p-4 shadow-2xl backdrop-blur sm:bottom-6">
-              <p className="text-sm font-bold text-white">Dr. Marcus Galante</p>
+              <p className="text-sm font-bold text-white">Dr. Luiz Braz de Melo Machado Junior</p>
               <p className="mt-1 text-xs leading-5 text-zinc-300">
                 Atuação em disputas contra plataformas digitais e recuperação de
                 ativos online.
@@ -505,8 +513,8 @@ export default function Home() {
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-4 sm:px-8 lg:grid-cols-2 lg:items-center">
           <div className="relative min-h-[420px] overflow-hidden rounded-2xl border border-amber-200 bg-gradient-to-b from-[#fffaf2] to-[#e2b879]/30">
             <Image
-              src="/lawyer_portrait_transparent.png"
-              alt="Dr. Marcus Galante"
+              src="/dr-luiz-about.png"
+              alt="Dr. Luiz Braz de Melo Machado Junior"
               fill
               className="object-contain object-bottom"
               sizes="(min-width: 1024px) 560px, 100vw"
@@ -521,7 +529,7 @@ export default function Home() {
               Técnica, urgência e comunicação direta.
             </h2>
             <p className="mt-6 text-lg leading-8 text-zinc-600">
-              A MVG Advogados atua em Direito Digital e disputas contra plataformas
+              A BSB Escritório de Advogados atua em Direito Digital e disputas contra plataformas
               quando contas, perfis, canais ou ativos online são bloqueados,
               invadidos ou removidos sem uma resposta adequada.
             </p>
@@ -652,8 +660,8 @@ export default function Home() {
 
       <footer className="border-t border-zinc-200 bg-white px-4 py-10 text-center text-zinc-500">
         <p className="font-medium">
-          © {new Date().getFullYear()} MVG Advogados - Dr. Marcus Galante
-          (OAB-SP 373204)
+          © {new Date().getFullYear()} BSB Escritório de Advogados - Dr. Luiz Braz de Melo Machado Junior
+          (OAB/SP 548.486)
         </p>
         <p className="mx-auto mt-4 max-w-2xl text-sm leading-6">
           Este site não faz parte do Google LLC, Meta Platforms Inc. ou outras
@@ -665,7 +673,7 @@ export default function Home() {
         href={primaryWhatsApp}
         target="_blank"
         rel="noreferrer"
-        aria-label="Falar com a MVG Advogados pelo WhatsApp"
+        aria-label="Falar com a BSB Escritório de Advogados pelo WhatsApp"
         className="whatsapp-neon-cta whatsapp-floating-icon fixed bottom-8 right-8 z-50 hidden size-16 items-center justify-center rounded-full p-0 text-white shadow-2xl md:inline-flex"
       >
         <MessageCircle size={31} strokeWidth={2.4} />

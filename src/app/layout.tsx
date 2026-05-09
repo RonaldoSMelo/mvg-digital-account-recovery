@@ -13,7 +13,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Recuperação de Contas Digitais | MVG Advogados",
+  title: "Recuperação de Contas Digitais | BSB Escritório de Advogados",
   description:
     "Advocacia em Direito Digital para contas hackeadas, bloqueadas ou banidas em Instagram, WhatsApp, Facebook, Google e plataformas de venda.",
   keywords: [
@@ -22,14 +22,15 @@ export const metadata: Metadata = {
     "conta banida WhatsApp",
     "advogado direito digital",
     "recuperação de contas digitais",
-    "MVG Advogados",
+    "BSB Escritório de Advogados",
+    "Dr. Luiz Braz de Melo Machado Junior",
   ],
   robots: {
     index: true,
     follow: true,
   },
   openGraph: {
-    title: "Recuperação de Contas Digitais | MVG Advogados",
+    title: "Recuperação de Contas Digitais | BSB Escritório de Advogados",
     description:
       "Atuação jurídica para recuperar contas bloqueadas, hackeadas ou banidas em plataformas digitais.",
     type: "website",
